@@ -1,0 +1,13 @@
+<html>
+<head>
+    <title>Resume</title>
+</head>
+
+<body>
+    <nav>
+        <a href="arpi.html">Arpi</a>
+        <a href="projects.html">Projects</a>
+        <a href="resume.html">Resume</a>
+    </nav>
+</body>
+</html>
