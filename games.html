@@ -1,6 +1,7 @@
 <html>
 <head>
     <title>Games</title>
+    <script src="https://cjrtnc.leaningtech.com/4.2/loader.js"></script>
 </head>
 
 <body>
@@ -11,6 +12,15 @@
         <a href="resume.html">Resume</a>
     </nav>
 
-    <h1>Games loading...</h1>
+    <h1>Frogger</h1>
+    <div id="game"></div>
+
+    <script>
+        (async () => {
+            await cheerpjInit();
+            cheerpjCreateDisplay(600, 600, document.getElementById("game"));
+            await cheerpjRunMain("FroggerMain", "/app/Frogger.jar");
+        })();
+    </script>
 </body>
 </html>
